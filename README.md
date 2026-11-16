@@ -8,6 +8,13 @@
 
 > **Enterprise Digital Marketing Analytics Platform**: An end-to-end multi-table BI solution modeling **400,000+ real-time ad interaction event logs** across Meta's flagship advertising platforms (**Facebook & Instagram**). Evaluates full-funnel customer acquisition, creative format efficiency, viral engagement, and ROI across a **$2.54 Million ad spend**.
 
+[![Executive Project Report](https://img.shields.io/badge/Project_Report-Official_PDF_Handover-emerald?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./Meta_Ad_Campaign_Performance_Project_Report.pdf)
+[![Technical Handover MD](https://img.shields.io/badge/Documentation-Technical_Handover_MD-blue?style=for-the-badge&logo=markdown&logoColor=white)](./PROJECT_REPORT.md)
+
+> 📄 **Official Technical Handover & Complete Project Report:**
+> - 📥 **[Download Complete Executive Project Report (PDF)](./Meta_Ad_Campaign_Performance_Project_Report.pdf)**
+> - 📖 **[Read Full End-to-End Technical Documentation (Markdown)](./PROJECT_REPORT.md)**
+
 ---
 
 ## 📌 Executive Summary & Business Context
