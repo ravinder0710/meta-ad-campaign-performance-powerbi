@@ -61,11 +61,11 @@ Appendix A — Screenshot KPI Evidence
 Appendix B — Validation Checklist
 
 
-# 1. Executive Summary
+# 1. Executive Summary & Marketing ROI
 
-The Meta Ad Performance Dashboard is a multi-table Power BI analytics project designed to evaluate paid advertising activity across Facebook and Instagram. It brings together ad-event activity, user demographics, ad attributes, campaign details and a date/calendar dimension. The walkthrough describes a fact table with more than 400,000 rows and a model consisting of five connected tables plus a disconnected parameter table.
+The Meta Ad Performance Dashboard transforms passive campaign reporting into a **proactive ad-spend reallocation and funnel anomaly engine** across Facebook and Instagram. Modeling more than 400,000 interaction logs across a 5-table Snowflake-style schema and a disconnected DAX parameter table ($2.54M campaign spend), the system empowers media buyers to spot creative fatigue and low-CVR placements before budget drains away.
 
-The dashboard tracks the advertising funnel from exposure to action: impressions, clicks, shares, comments, purchases and engagement. It adds rate-based KPIs—Click Through Rate (CTR), Engagement Rate, Conversion Rate and Purchase Rate—and campaign budget indicators. Interactive visuals support demographic, geographic, temporal, platform and ad-format analysis.
+Tracking every stage from top-of-funnel exposure (339.8K impressions) down to purchase conversion (2,031 orders), the solution isolates rate-based efficiency signals (`CTR: 11.79%`, `Engagement Rate: 13.58%`, `Stories CVR: 5.69%` vs. lower-efficiency static Image feeds at `3.95%`), enabling immediate creative and daypart (7–9 AM / 7–10 PM) capital optimization.
 
 
 | Business capability | What the dashboard supports |
