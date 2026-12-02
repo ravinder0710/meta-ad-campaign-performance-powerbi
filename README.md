@@ -2,6 +2,7 @@
 ### 400K Event Logs • Snowflake Schema • Dynamic Parameterization • $2.54M Budget Reallocation ROI
 **Stack:** Microsoft Power BI · Snowflake Schema · DAX Field Parameters · PostgreSQL · MySQL · SQL
 
+[![Live Case Study](https://img.shields.io/badge/Live_Case_Study-ravinder0710.github.io-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ravinder0710.github.io/meta-project.html)
 [![Power BI Desktop](https://img.shields.io/badge/Power_BI_Desktop-2024-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://powerbi.microsoft.com/)
 [![DAX Measures](https://img.shields.io/badge/DAX-Dynamic_Parameters-00758F?style=for-the-badge)](https://dax.guide/)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-15.0+-336791?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
@@ -278,14 +279,13 @@ meta-ad-campaign-performance-powerbi/
 
 ---
 
-## 👨‍💻 Author & Contact
+## 👨‍💼 Author & Contact
 
 **Ravinder Gupta**  
-*Data Analyst | SQL · Power BI · DAX · Python · Advanced Excel*
+*Independent Analytics Consultant | Data & BI Analyst*  
 
-* 📧 **Email**: [iamravindergupta17@gmail.com](mailto:iamravindergupta17@gmail.com)
-* 💼 **GitHub**: [github.com/ravinder0710](https://github.com/ravinder0710)
-* 📍 **Location**: Gurugram (Delhi-NCR), India
-
----
-*Developed with a commitment to data integrity, scalable modeling, and actionable business intelligence.*
+- 📍 **Location:** Gurugram (Delhi-NCR), India  
+- 🌐 **Portfolio:** [ravinder0710.github.io](https://ravinder0710.github.io)  
+- 💼 **LinkedIn:** [linkedin.com/in/ravinder-gupta-da](https://www.linkedin.com/in/ravinder-gupta-da)  
+- 📧 **Email:** [iamravindergupta17@gmail.com](mailto:iamravindergupta17@gmail.com)  
+- 🐙 **GitHub:** [github.com/ravinder0710](https://github.com/ravinder0710)
